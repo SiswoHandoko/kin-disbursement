@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Runtime logs
+*.log
+npm-debug.log*
+
+# Generated outputs
+output/*.csv

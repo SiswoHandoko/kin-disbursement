@@ -1,0 +1,25 @@
+{
+    "name": "kin-disbursement",
+    "version": "1.0.0",
+    "description": "Repo for Kin Disbursement",
+    "main": "send-token.js",
+    "scripts": {
+        "send": "node send-token.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/SiswoHandoko/kin-disbursement.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/SiswoHandoko/kin-disbursement/issues"
+    },
+    "homepage": "https://github.com/SiswoHandoko/kin-disbursement#readme",
+    "dependencies": {
+        "dotenv": "^17.3.1",
+        "ethers": "^6.16.0"
+    }
+}
